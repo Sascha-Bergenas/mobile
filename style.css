@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --primary-color: #ffcdb2;
+  --secondary-color: #ffb4a2;
+  --nav-color: #e5989b;
+  --dropdown-color: #b5838d;
+  --text-color: #6d6875;
+}
+body {
+  background-color: var(--primary-color);
+  color: var(--text-color);
+}
+
+#navbar {
+  background-color: var(--nav-color);
+  padding: 1rem;
+  border-radius: 0 0 1rem 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+.container {
+  border: 2px solid var(--dropdown-color);
+  background-color: var(--secondary-color);
+  border-radius: 1rem;
+  padding: 1rem;
+  margin: 1rem;
+}
+#dropdown {
+  list-style: none;
+  display: flex;
+}
+.links {
+  margin: 1rem;
+  display: none;
+}
+.burger {
+  width: 35px;
+  height: 5px;
+  background-color: var(--text-color);
+  margin: 6px 0;
+  transition: 0.4s;
+}
+#hamburger {
+  display: inline-block;
+  cursor: pointer;
+}
+.change #burger1 {
+  transform: translate(0, 11px) rotate(-45deg);
+}
+.change #burger2 {
+  opacity: 0;
+}
+.change #burger3 {
+  transform: translate(0, -11px) rotate(45deg);
+}
